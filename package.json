@@ -1,0 +1,27 @@
+{
+  "name": "graphql-rick-and-morty",
+  "version": "1.0.0",
+  "description": "GraphQL BFF for the Rick and Morty API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "graphql",
+    "rick-and-morty",
+    "apollo-server",
+    "bff"
+  ],
+  "author": "Thais Souza",
+  "license": "MIT",
+  "dependencies": {
+    "apollo-server": "^3.12.0",
+    "graphql": "^16.7.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
