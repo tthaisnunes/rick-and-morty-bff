@@ -6,7 +6,7 @@ export const episodeResolver = {
     episodes: async () => await getAllEpisodes(),
     episode: async (_, { id }) => await getEpisodeById(id),
   },
-  Episode: {
+  EpisodeWithCharacter: {
     characters: async (parent) => {
       if (!parent.characters) return [];
       const ids = parent.characters.map(url => url.split("/").pop());

@@ -1,7 +1,7 @@
 import { gql } from "apollo-server";
 
 export const locationSchema = gql`
-  type Location {
+  type LocationWithCharacterDetails {
     id: ID!
     name: String!
     type: String
@@ -9,8 +9,15 @@ export const locationSchema = gql`
     residents: [Character]
   }
 
+  type Location {
+    id: ID!
+    name: String!
+    type: String
+    dimension: String
+  }
+
   extend type Query {
     locations: [Location]
-    location(id: ID!): Location
+    location(id: ID!): LocationWithCharacterDetails
   }
 `;
