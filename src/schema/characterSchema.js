@@ -1,7 +1,7 @@
 import { gql } from "apollo-server";
 
 export const characterSchema = gql`
-  type Character {
+  type CharacterDetails {
     id: ID!
     name: String!
     status: String
@@ -13,9 +13,21 @@ export const characterSchema = gql`
     location: Location
     episode: [Episode]
   }
+  
+  type Character {
+    id: ID!
+    name: String!
+    status: String
+    species: String
+    type: String
+    gender: String
+    image: String
+    origin: Location
+    location: Location
+  }
 
   extend type Query {
     characters: [Character]
-    character(id: ID!): Character
+    character(id: ID!): CharacterDetails
   }
 `;
